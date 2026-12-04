@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+        //    $("#show").click(function(){
+        //      $("div").show(1000)
+        //    })
+
+
+        //    $("#hide").click(function(){
+        //      $("div").hide(1000)
+        //    })
+
+        //      $("#toggle").click(function(){
+        //      $("div").toggle(1000)
+        //    })
+
+        //   $("#show").click(function(){
+        //      $("div").fadeIn(1000)
+        //    })
+
+        //      $("#hide").click(function(){
+        //      $("div").fadeOut(1000)
+        //    })
+
+        //      $("#toggle").click(function(){
+        //      $("div").fadeTo(1000,0.5)
+        //    })
+
+        //   $("#show").click(function(){
+        //      $("div").slideDown(1000)
+        //    })
+
+        //      $("#hide").click(function(){
+        //      $("div").slideUp(1000)
+        //    })
+
+        //      $("#toggle").click(function(){
+        //      $("div").slideToggle(1000)
+        //    })
+
+        //   $("#show").click(function(){
+        //      $("div").animate({marginTop:"200px",marginLeft:"200px"},1000)
+        //    })
+
+        //     $("#hide").click(function(){
+        //      $("div").animate({marginTop:"0px",marginLeft:"0px"},1000)
+        //    })
+
+
+         $("#show").click(function(){
+             $("div").animate({width:"500px"},3000)
+             $("div").animate({height:"500px"},3000)
+           })
+
+
+        //     $("#hide").click(function(){
+        //      $("div").clearQueue()
+        //    })
+
+
+         $("#hide").click(function(){
+             $("div").stop()
+           })
+        })
+    </script>
+
+    <style>
+        div{
+            height: 200px;
+            width: 200px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <button id="show">Show</button>
+    <button id="hide">Hide</button>
+    <button id="toggle">Toggle</button>
+
+    <div></div>
+</body>
+</html>

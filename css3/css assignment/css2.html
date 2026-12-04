@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .outer {
+            width: 900px;
+            height: 500px;
+            border: 2px solid black;
+            position: relative;
+        }
+
+        .left {
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            background-color: red;
+            position: absolute;
+            left: 0;
+            top: 200px;
+            animation: left 3s infinite;
+        }
+
+        @keyframes left {
+            0%{
+                top:200px;
+                left:0px;
+            }
+            50%{
+                top:200px;
+                left:400px;
+                background-color: rgb(255, 230, 0);
+                opacity: 0.4;
+            }
+            100%{
+                top:200px;
+                left:0px;
+            }
+        }
+
+        .right {
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            background-color: blue;
+            position: absolute;
+            right: 0;
+            top: 200px;
+            animation: right 3s infinite;
+        }
+        @keyframes right {
+            0%{
+                top:200px;
+                left:800px;
+            }
+            50%{
+                top: 200px;
+                left: 400px;
+                background-color: blueviolet;
+                opacity: 0.4;
+            }
+            100%{
+                top:200px;
+                left: 800px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="outer">
+        <div class="left"></div>
+        <div class="right"></div>
+    </div>
+
+</body>
+</html>

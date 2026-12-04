@@ -1,0 +1,114 @@
+<html>
+	<head>
+		<script>
+		<!-- class Car{ -->
+			<!-- constructor(brand, color){ -->
+				<!-- this.carbrand = brand; -->
+				<!-- this.carcolor = color; -->
+			<!-- } -->
+			<!-- showDetails(){ -->
+				<!-- console.log("Car Details"); -->
+				<!-- console.log(this.carbrand); -->
+				<!-- console.log(this.carcolor); -->
+			<!-- } -->
+		<!-- } -->
+		
+		<!-- c1 = new Car("Tata","white"); -->
+		<!-- c1.showDetails(); -->
+		
+		<!-- c2 = new Car("Maruti", "Black"); -->
+		<!-- c2.showDetails(); -->
+		
+		<!-- class Laptop{ -->
+			<!-- constructor(brand,model,price){ -->
+				<!-- this.brand = brand; -->
+				<!-- this.model = model; -->
+				<!-- this.price = price; -->
+			<!-- } -->
+				<!-- details(){ -->
+				<!-- console.log(this.brand +" has a "+ this.model+ " which cost" + " ₹ " + this.price); -->
+				<!-- } -->
+		<!-- } -->
+		
+		<!-- Laptop1 = new Laptop("HP", "15db", 10000); -->
+		<!-- Laptop1.details(); -->
+		
+		<!-- Laptop2 = new Laptop("Lenovo", "ThinkPad", 100000); -->
+		<!-- Laptop2.details(); -->
+		
+		
+		<!-- class Teacher{ -->
+			<!-- constructor(name, subject, experience){ -->
+				<!-- this.name = name; -->
+				<!-- this.subject = subject; -->
+				<!-- this.experience = experience; -->
+			<!-- } -->
+			
+			<!-- showTeacher(){ -->
+			<!-- console.log(this.name+" teaches " + this.subject+" & has "+this.experience + " experience"); -->
+			<!-- } -->
+		<!-- } -->
+		
+		<!-- t1 = new Teacher("John", "Deep Learning", "2yrs"); -->
+		<!-- t1.showTeacher(); -->
+		
+		<!-- t2 = new Teacher("Rohan", "Machine Learning", "6yrs"); -->
+		<!-- t2.showTeacher(); -->
+		
+		
+		class bankAccount {
+		 constructor(accountNumber, accountHolder, balance){
+			this.accountNumber=accountNumber;
+			this.accountHolder=accountHolder;
+			this.balance=balance;
+		}
+		
+			deposit(Amount){
+				this.balance=this.balance+Amount;
+				console.log("deposit amount " + this.balance);
+			}
+			
+			withdraw(Amount){
+				if(this.balance>=Amount){
+					this.balance=this.balance-Amount;
+					console.log("Amount Debited is "+Amount);
+					console.log("Available Balance " +this.balance);
+				}else{
+					console.log("Insufficent Amount");
+				}
+			}
+			
+			showDetails(){
+				console.log(this.accountNumber +" "+ this.accountHolder +" "+this.balance);
+			
+			}
+			
+		}
+		
+		b1= new bankAccount;
+		b1.accountNumber = 01234567890;
+		b1.accountHolder = "John";
+		b1.balance = 20000;
+		deposit_amount= 10000;
+		withdraw_amount= 20;
+		b1.deposit(deposit_amount);
+		b1.withdraw(withdraw_amount);
+		b1.showDetails();
+		
+		
+		
+		
+		
+		
+		
+		</script>
+	
+	</head>
+	<body>
+	
+	
+	
+	</body>
+
+
+</html>

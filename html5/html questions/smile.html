@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smiley Face</title>
+</head>
+
+<body>
+
+<canvas id="mycanvas"
+        width="800"
+        height="800"
+        style="border: 2px solid black;">
+</canvas>
+
+<script>
+
+const canvas = document.getElementById("mycanvas");
+const context = canvas.getContext("2d");
+
+
+// =====================================
+// FACE
+// =====================================
+
+context.beginPath();
+
+context.arc(
+    400,              // x
+    400,              // y
+    300,              // radius
+    0,                // start angle
+    2 * Math.PI       // end angle
+);
+
+context.lineWidth = 5;
+context.strokeStyle = "black";
+context.stroke();
+
+
+// =====================================
+// LEFT EYE
+// =====================================
+
+context.beginPath();
+
+context.arc(
+    270,
+    280,
+    50,
+    0,
+    2 * Math.PI
+);
+
+context.lineWidth = 4;
+context.stroke();
+
+
+// =====================================
+// RIGHT EYE
+// =====================================
+
+context.beginPath();
+
+context.arc(
+    530,
+    280,
+    50,
+    0,
+    2 * Math.PI
+);
+
+context.lineWidth = 4;
+context.stroke();
+
+context.beginPath()
+context.moveTo(100,250)
+context.bezierCurveTo(0,-70,500,-70,400,250)
+context.stroke()
+
+context.beginPath()
+context.moveTo(100,250)
+context.bezierCurveTo(0,-70,500,-70,400,250)
+context.stroke()
+
+
+
+context.beginPath();
+context.moveTo(400, 340);
+context.lineTo(350, 500);
+context.quadraticCurveTo(350, 540,430, 540);
+
+context.lineWidth = 5;
+context.strokeStyle = "black";
+context.stroke();
+
+context.beginPath();
+context.moveTo(280, 540);
+context.quadraticCurveTo(400, 620,520, 540);
+context.lineWidth = 5;
+context.stroke();
+
+context.beginPath();
+context.moveTo(280, 540);
+context.quadraticCurveTo(400, 700,520, 540);
+context.lineWidth = 5;
+context.stroke();
+
+
+// =====================================
+// SMILE CORNER LEFT
+// =====================================
+
+context.beginPath();
+
+context.moveTo(280, 540);
+context.lineTo(300, 555);
+
+context.lineWidth = 5;
+context.stroke();
+
+
+// =====================================
+// SMILE CORNER RIGHT
+// =====================================
+
+context.beginPath();
+
+context.moveTo(520, 540);
+context.lineTo(500, 555);
+
+context.lineWidth = 5;
+context.stroke();
+
+</script>
+
+</body>
+</html>

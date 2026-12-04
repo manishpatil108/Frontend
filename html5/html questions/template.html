@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Location</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 50%;
+            margin: auto;
+        }
+
+        header {
+            height: 250px;
+            width: 100%;
+        }
+
+        header img {
+            height: 250px;
+            width: 100%;
+            display: block;
+        }
+
+        nav {
+            height: 150px;
+            width: 100%;
+        }
+
+        nav .location {
+            height: 100px;
+            width: 25%;
+            float: left;
+            text-align: center;
+            padding-top: 10px;
+        }
+
+        nav .location p {
+            margin-top: 10px;
+        }
+
+        nav .locate {
+            clear: both;
+            text-align: center;
+            color: gray;
+            padding-top: 10px;
+        }
+
+        section {
+            height: 700px;
+            width: 100%;
+        }
+
+        aside {
+            height: 700px;
+            width: 60%;
+            float: left;
+            /* text-align: center; */
+            padding-top: 30px;
+        }
+
+        aside h1 {
+            padding: 5px;
+        }
+
+        aside p {
+            padding: 5px;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        form label {
+            display: inline-block;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            /* padding-right:190px; */
+        }
+
+        form input[type="text"],
+        form input[type="email"] {
+            width: 300px;
+            height: 35px;
+            padding: 5px;
+        }
+        form textarea {
+            width: 300px;
+            height: 100px;
+            padding: 5px;
+            resize: none;
+        }
+
+        form input[type="submit"] {
+            margin-top: 15px;
+            padding: 10px 25px;
+        }
+
+        
+
+        article {
+            height: 700px;
+            width: 40%;
+            float: left;
+            padding: 20px;
+        }
+
+        article iframe {
+            width: 100%;
+            height: 450px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <img src="building.jpg" alt="Building image">
+        </header>
+
+        <nav>
+
+            <div class="location">
+                <h3>Sydney</h3>
+                <p>
+                    45 Pirrama Rd, Pyrmont<br>
+                    NSW 2022
+                </p>
+            </div>
+
+            <div class="location">
+                <h3>Melbourne</h3>
+                <p>
+                    163 Collins St, Melbourne<br>
+                    VIC 3000
+                </p>
+            </div>
+
+            <div class="location">
+                <h3>Los Angeles</h3>
+                <p>
+                    340 Main St, Venice CA<br>
+                    90291, USA
+                </p>
+            </div>
+
+            <div class="location">
+                <h3>London</h3>
+                <p>
+                    37 Main<br>
+                    Street London EC4 5TB
+                </p>
+            </div>
+
+            <div class="locate">
+                <b>Image by PicsKart</b>
+            </div>
+
+        </nav>
+
+        <section>
+
+            <aside>
+
+                <h1>Get in Touch</h1>
+
+                <p style="font-size: 20px;">
+                    Have an inquiry or some feedback for us?
+                    Fill out the<br>
+                    form below to contact our team
+                </p>
+
+                <form>
+
+                    <label >Name</label><br>
+                    <input type="text" placeholder="Enter your name">
+                    <br>
+
+                    <label >Email</label><br>
+                    <input type="email" placeholder="Enter your Email">
+                    <br>
+
+                    <label>How can we Help</label><br>
+                    <textarea placeholder="Enter your message"></textarea>
+                    <br>
+
+                    <input type="submit" value="Submit">
+
+                </form>
+
+            </aside>
+
+            <article>
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60353.11200440484!2d73.00510519999999!3d19.016658899999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c20c57446235%3A0xf2065ffad82ad892!2sNexus%20Seawoods!5e0!3m2!1sen!2sin!4v1788427728126!5m2!1sen!2sin"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+
+            </article>
+
+        </section>
+
+    </div>
+
+</body>
+</html>

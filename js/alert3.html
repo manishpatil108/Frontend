@@ -1,0 +1,36 @@
+<html>
+<head>
+<script>
+function func(){
+a=eval(operator.n1.value)
+b=operator.symbol.value
+c=eval(operator.n2.value)
+switch(b){
+case "+":
+alert(a+c)
+break;
+
+case "-":
+alert(a-c)
+break;
+
+case "/":
+alert(a/c)
+break;
+
+case "*":
+alert(a*c)
+break;
+}
+}
+</script>
+</head>
+<body>
+<form name="operator">
+		<input type="text" name="n1"> <br>
+		<input type="text" name="symbol"><br>
+		<input type="text" name="n2"><br>
+		<input type="button" value="click" onclick="func()">
+	</form>
+</body>
+</html>

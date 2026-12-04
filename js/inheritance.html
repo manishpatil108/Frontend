@@ -1,0 +1,139 @@
+<html>
+<head>
+<script>
+
+<!-- class A{ -->
+  <!-- get(){ -->
+    <!-- console.log("this is get from class A") -->
+  <!-- } -->
+<!-- } -->
+
+<!-- class B extends A{ -->
+  <!-- put(){ -->
+    <!-- console.log("this is get from class B") -->
+  <!-- } -->
+<!-- } -->
+
+<!-- obj=new B() -->
+<!-- obj.get() -->
+<!-- obj.put() -->
+
+
+<!-- class A{ -->
+<!-- constructor(a,b){ -->
+  <!-- console.log(b) -->
+<!-- } -->
+  <!-- get(){ -->
+    <!-- console.log("this is get from class A") -->
+  <!-- } -->
+<!-- } -->
+
+<!-- class B extends A{ -->
+<!-- constructor(a,b){ -->
+   <!-- console.log(a) -->
+   <!-- super(a,b) -->
+<!-- } -->
+  <!-- put(){ -->
+    <!-- console.log("this is get from class B") -->
+  <!-- } -->
+<!-- } -->
+
+<!-- obj=new B(100,200) -->
+<!-- obj.get() -->
+<!-- obj.put() -->
+
+
+//multilevel 
+<!-- class A{ -->
+  <!-- get(){ -->
+    <!-- console.log("this is get from class A") -->
+  <!-- } -->
+<!-- } -->
+
+<!-- class B extends A{ -->
+  <!-- put(){ -->
+    <!-- console.log("this is get from class B") -->
+  <!-- } -->
+<!-- } -->
+
+
+<!-- class C extends B{ -->
+  <!-- display(){ -->
+    <!-- console.log("this is get from class C") -->
+  <!-- } -->
+<!-- } -->
+<!-- obj=new C() -->
+<!-- obj.get() -->
+<!-- obj.put() -->
+<!-- obj.display() -->
+
+//with cont 
+
+<!-- class A{ -->
+<!-- constructor(a){ -->
+   <!-- console.log(a) -->
+<!-- } -->
+  <!-- get(){ -->
+    <!-- console.log("this is get from class A") -->
+  <!-- } -->
+<!-- } -->
+
+<!-- class B extends A{ -->
+<!-- constructor(a,b){ -->
+   <!-- console.log(b) -->
+   <!-- super(a) -->
+<!-- } -->
+  <!-- put(){ -->
+    <!-- console.log("this is get from class B") -->
+  <!-- } -->
+<!-- } -->
+
+
+<!-- class C extends B{ -->
+<!-- constructor(a,b){ -->
+  <!-- console.log(a) -->
+  <!-- super(a,b) -->
+<!-- } -->
+  <!-- display(){ -->
+    <!-- console.log("this is get from class C") -->
+  <!-- } -->
+<!-- } -->
+<!-- obj=new C(100,200) -->
+<!-- obj.get() -->
+<!-- obj.put() -->
+<!-- obj.display() -->
+
+
+//hierarchy 
+
+class A{
+  get(){
+    console.log("this is get from class A")
+  }
+}
+
+class B extends A{
+  put(){
+    console.log("this is get from class B")
+  }
+}
+
+
+class C extends A{
+  display(){
+    console.log("this is get from class C")
+  }
+}
+obj=new B()
+obj.get()
+obj.put()
+
+obj2=new C()
+obj2.get()
+obj2.display()
+
+
+
+</script>
+</head>
+</html>

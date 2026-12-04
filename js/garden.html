@@ -1,0 +1,46 @@
+<html>
+	<head>
+		<script>
+			class Vehicle{
+				constructor(brand,speed){
+					this.brand = brand;
+					this.speed = speed;
+				}
+				accelerate(){
+					console.log(this.brand+" is accelerated and it's speed is "+this.speed);
+				}
+				brake(){
+					console.log("Speed is "+ this.speed + "than apply brake");
+				}
+				displaySpeed(){
+					console.log("Speed of "+ this.brand + " is " +this.speed);
+				}
+			}
+				
+			
+			
+			class Car extends Vehicle{
+				constructor(brand,speed){
+					
+					super(brand,speed);
+				}
+			}	
+			
+			
+			
+			
+			c1 = new Car("Tata","100kmph");
+			c1.accelerate();
+			c1.brake();
+			c1.displaySpeed();
+			
+		
+		
+		
+		</script>
+	
+	</head>
+
+
+
+</html>

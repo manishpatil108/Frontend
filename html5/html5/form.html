@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        username : <input type="text" name="uname" autofocus placeholder="plz enter your name" required><br><br>
+        date : <input type="date" name="date" ><br><br>
+        time : <input type="time" name="time" ><br><br>
+        datetime : <input type="datetime-local" name="datetime" ><br><br>
+        week : <input type="week" name="week" ><br><br>
+        month : <input type="month" name="month" ><br><br>
+        password : <input type="password" name="password" ><br><br>
+        search : <input type="search" name="search" ><br><br>
+        url : <input type="url" name="url" ><br><br>
+        email : <input type="email" name="email" ><br><br>
+        number : <input type="number" name="number" min="1" max="10" step="2" ><br><br>
+        range : <input type="range" name="range" min="1" max="10" value="9"  ><br><br>
+         city : <input type="text" name="city" list="city" >
+         <datalist id="city">
+            <option>Mumbai</option>
+            <option>Pune</option>
+            <option>Nashik</option>
+            <option>Nagpur</option>
+         </datalist>
+         
+         <br><br>
+          patterns : <input type="text" name="pin" pattern="[0-9]{5}">
+          patterns : <input type="text" name="pin" pattern="[a-zA-Z]{5}"><br><br>
+        <input type="submit" value="admin" formnovalidate >
+        <input type="submit" value="user" >
+    </form>
+</body>
+</html>

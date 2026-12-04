@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>src="jquery-4.0.0.min.js"</script>
+    <script>
+        $(document).ready(function(){
+            $("button").click(function(){
+               $("p").after('<p><input type="text"></p>');
+               $("img").appendTo(".para");
+               $("img").clone().appendTo(".para");
+               $("p").wrap("<div></div>");
+               $("p").wrapAll("<div></div>");
+               $("p").wrapInner("<i></i>")
+            });
+        });
+    </script>
+    <style>
+        .para{
+            border: 2px solid red;
+            width: 100px;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <button>click</button><br>
+    <img src="tiger.jpg" width="200" height="170">
+    <div class="para"></div>
+    <p>welcome to cnc web</p>
+    <h3>oooooooooooooooooooooooooo</h3>
+    <h4>jjjjjjjjjjjjjjjjjjjjjjjjjj</h4>
+    <p>byyyyyyyyyyyyyyyyyyyyyyyyyy</p>
+    <h5>bbbbbbb</h5>
+</body>
+</html>

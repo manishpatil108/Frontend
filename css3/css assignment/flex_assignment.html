@@ -1,0 +1,76 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Box</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            color: white;
+        }
+
+        nav {
+            width: auto;
+            height: 80px;
+            background-color: black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .right-nav {
+            display: flex;
+            align-items: center;
+        }
+
+        .right-nav img {
+            height: 40px;
+            width: 40px;
+            margin-left: 20px;
+        }
+
+        .right-nav a {
+            color: white;
+            font-size: 18px;
+            font-family: 'Times New Roman', Times, serif;
+            padding-left: 15px;
+        }
+
+        .left-nav {
+            height: 40px;
+            display: flex;
+            align-items: center;
+            margin-left: auto;
+            gap: 25px;
+            margin-right: 30px;
+        }
+
+        .left-nav a {
+            font-size: 18px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="right-nav">
+            <img src="cart.jpg" alt="cart">
+            <a>Store M4</a>
+        </div>
+
+        <div class="left-nav">
+            <a>PAGES</a>
+            <a>WATCH VIDEO</a>
+            <a>BLOCKS</a>
+        </div>
+    </nav>
+
+</body>
+</html>
+

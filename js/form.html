@@ -1,0 +1,83 @@
+<html>
+<head>
+	<script>
+		function fun(){
+		  uname=Form.uname.value;
+		  if(uname==""){
+			alert("Please Enter Username");
+			return false;
+		  }
+		  if(uname.length<5||uname.length>10){
+			alert("Please Enter the Username of Length 5-10");
+			return false;
+		  }
+		  
+		  num=0
+		  for(i=0;i<uname.length;i++){
+			
+			if(uname.charCodeAt(i)>=48&&name.charCodeAt(i)<=57){
+				num=1;
+			}
+		  }
+		
+		
+		}
+	
+	
+	
+	
+	</script>
+
+
+
+</head>
+<body>
+	<form name="Form" onsubmit="return fun()">
+		Username :- <input type="text" name="uname"><br>
+		Email id :- <input type="text" name="uemail"><br>
+		Password :- <input type="text" name="upass"><br>
+		Confirm Password :- <input type="text" name="upass"><br>
+		Mobile Number :- <input type="text" name="umobile"><br>
+		Gender :- <input type="radio" name="gender" value="male" >Male
+	    <input type="radio" name="gender" value="female">Female<br>
+		<input type="checkbox" checked>
+        <label>I Agree Terms and Conditions</label><br>
+		<input type="Submit" name="submit">
+		<input type="Reset" name="reset">
+		
+	</form>
+
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>

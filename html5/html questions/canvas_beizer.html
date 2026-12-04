@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <canvas id="mycanvas" height="800" width="800" style="border: 2px solid;"></canvas>
+    <script>
+        canvas =document.getElementById("mycanvas");
+        context =canvas.getContext("2d");
+        context.beginPath()
+        x=400
+        y=400
+        r=300
+        sa=0*Math.PI 
+        ea=2*Math.PI 
+        ck=true
+
+        context.arc(x,y,r,sa,ea,ck)
+        context.lineWidth=6
+        context.strokeStyle='black'
+        context.stroke()
+
+        context.beginPath()
+        x=270
+        y=270
+        r=50
+        sa=0*Math.PI 
+        ea=2*Math.PI 
+        ck=true
+
+        context.arc(x,y,r,sa,ea,ck)
+        context.lineWidth=6
+        context.strokeStyle='black'
+        context.stroke()
+
+        context.beginPath()
+        x=560
+        y=280
+        r=50
+        sa=0*Math.PI 
+        ea=2*Math.PI 
+        ck=true
+
+        context.arc(x,y,r,sa,ea,ck)
+        context.lineWidth=6
+        context.strokeStyle='black'
+        context.stroke()
+
+        context.beginPath()
+        context.moveTo(150,300)
+        context.quadraticCurveTo(300,30,400,300);  // x y x y
+        context.stroke();
+
+        
+
+    </script>
+</body>
+</html>

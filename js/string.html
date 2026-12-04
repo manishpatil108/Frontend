@@ -1,0 +1,62 @@
+<html>
+<head>
+<script>
+
+//string: collection of the characters 
+
+<!-- str="Javascript" -->
+<!-- str2=new String("Javascript is a client is based application") -->
+
+<!-- console.log(str2) -->
+<!-- console.log(str2.length) -->
+<!-- console.log(typeof str2) -->
+<!-- console.log( str2[2]) -->
+
+<!-- //methods  -->
+
+<!-- console.log(str2.charAt(2))  //to find index no through code  -->
+<!-- console.log(str2.charCodeAt(2)) //to find character ascci code -->
+<!-- console.log(str2.localeCompare("Javascrip")) //to compare the string -->
+<!-- console.log(str2.indexOf("is")) //index no of specific word or character -->
+<!-- console.log(str2.lastIndexOf("is")) //last index no  -->
+<!-- console.log(str2.toUpperCase()) // -->
+<!-- console.log(str2.toLowerCase()) -->
+<!-- console.log(str2.startsWith("oavascrip")) -->
+<!-- console.log(str2.endsWith("on")) -->
+<!-- console.log(str2.replace("is","tooo")) -->
+<!-- console.log(str2.split("a")) -->
+<!-- console.log(str2.concat(str)) -->
+
+
+  stirng = "HeLLo WoRlD"  //find capital letters
+  upper = 0;
+  for(i=0;i<stirng.length;i++){
+	if(stirng[i]>="A"&&stirng[i]<="Z"){
+		console.log(stirng[i]);
+		upper++;
+	}
+  
+  }
+  console.log(upper);
+  
+str=" HeLLo WoRlD "  //find space
+space=0;
+for(i=0;i<str.length;i++) {
+	if(str.charCodeAt(i)=="32"){
+		space++;
+	}
+}console.log(space)
+
+
+
+
+string="HeLLo WoRlD"  //reverse
+console.log(string.split("").reverse().join(""));
+
+
+
+
+
+</script>
+</head>
+</html>

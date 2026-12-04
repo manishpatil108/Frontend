@@ -1,0 +1,148 @@
+<html>
+	<head>
+		<script>
+		class Teacher{
+			teach(){
+			console.log("Teacher is teaching students");
+			}
+		}
+		class MathTeacher extends Teacher{
+			explainMath(){
+				console.log("Maths Teacher is explaining Algebra");
+			}
+		 }
+		t1 = new MathTeacher();
+		t1.explainMath();
+		t1.teach();
+		
+		class Vehicle{
+			constructor(brand, model){
+				this.brand = brand;
+				this.model = model;
+			}
+			start(){
+				console.log(this.brand+" " +this.model + " is starting");
+			}
+			stop(){
+				console.log(this.brand+ " " +this.model +" is stopping");
+			}
+			}
+			
+			class Car extends Vehicle{
+			constructor(brand, model, fuelType){
+				super(brand, model);
+				this.brand = brand;
+				this.model = model;
+				this.fuelType = fuelType;
+			}
+			
+			displayDetails(){
+				console.log("Car Details: "+this.brand+" "+this.model+", Fuel: "+this.fuelType);
+			}			
+			}
+			
+			c1 = new Car("Toyota", "Innova", "Diesel");
+			c1.start();
+			c1.displayDetails();
+			c1.stop();
+			
+			c2 = new Car("Tato", "Nano", "Petrol");
+			c2.start();
+			c2.displayDetails();
+			c2.stop();
+			
+			class Person{
+				constructor(name,age){
+					this.name = name;
+					this.age = age;
+				}
+				displayPerson(){
+					console.log("Name: "+this.name+", Age: "+this.age);
+				}
+			}
+			
+			class Employee extends Person{
+				constructor(name,age,employeeId){
+					super(name,age);
+					this.employeeId = employeeId;
+					
+				}
+				displayEmployee(){
+					console.log("Employee ID: "+this.employeeId);
+				}
+			}
+			
+			class Manager extends Employee{
+				constructor(name,age,employeeId,department) {
+					super(name,age,employeeId);
+					this.department = department;
+					
+				}
+				displayManager(){
+					console.log("Department: "+this.department);
+				}
+			}
+			
+			m1 = new Manager("Manish", 21, "Emp1234","AI&DS");
+			m1.displayPerson();
+			m1.displayEmployee();
+			m1.displayManager();
+			
+			class Shape{
+				area(){
+					console.log("This is the area method for shapes");
+				}
+			}
+			class Circle extends Shape{
+				constructor(radius){
+					super();
+					this.radius = radius;
+				}
+				 area(){
+					console.log("Area of Circle: " + (3.142 * this.radius * this.radius));
+                }
+					
+				
+			}
+			class Rectangle extends Shape{
+				constructor(length,width){
+					super();
+					this.length = length;
+					this.width = width;
+				}
+					area(){
+					console.log("Area of Rectangle: " + (this.length * this.width));
+					}
+					
+				
+			}
+			class Triangle extends Shape{
+				constructor(base,height){
+					super();
+					this.base = base;
+					this.height = height;
+				}
+					area(){
+					console.log("Area of Triangle: " + (0.5 * this.base * this.height));
+					}
+					
+				
+			}
+			
+			c1 = new Circle(5);
+			c1.area();
+			
+			r1 = new Rectangle(2,4);
+			r1.area();
+			
+			t1 = new Triangle(10,5);
+			t1.area();
+			
+			
+			
+			
+		
+		
+		</script>
+	</head>
+</html>

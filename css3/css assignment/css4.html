@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bar Chart</title>
+
+    <style>
+        .outer {
+            width: 800px;
+            height: 600px;
+            border: 2px solid black;
+            position: relative;
+        }
+        .r1 {
+            height: 150px;
+            width: 80px;
+            background-color: black;
+            position: absolute;
+            bottom: 0;
+            left: 20px;
+            animation: r1 1s infinite;
+        }
+        @keyframes r1 {
+            0%{
+                height: 150px;
+                width: 80px;
+                background-color: rgb(159, 51, 51);
+            }
+            25%{
+                height: 200px;
+                width: 80px;
+                background-color: rgb(31, 31, 174);
+            }
+             50%{
+                height: 250px;
+                width: 80px;
+                background-color: rgb(110, 205, 110);
+            }
+            75%{
+                height:550px;
+                width: 80px;
+                background-color: rgb(100, 26, 70);
+            }
+            100%{
+                height: 10px;
+                width: 80px;
+                background-color: black;
+            }
+        }
+
+        .r2 {
+            height: 400px;
+            width: 80px;
+            background-color: black;
+            position: absolute;
+            bottom: 0;
+            left: 150px;
+            animation: r2 2s infinite;
+        }
+
+        @keyframes r2 {
+            0%{
+                height: 400px;
+                width: 80px;
+                background-color: rgb(40, 109, 144);
+            }
+            25%{
+                height: 200px;
+                width: 80px;
+                background-color: rgb(59, 166, 170);
+            }
+             50%{
+                height: 600px;
+                width: 80px;
+                background-color: rgb(110, 205, 110);
+            }
+            75%{
+                height: 150px;
+                width: 80px;
+                background-color: rgb(44, 169, 84);
+            }
+            100%{
+                height: 10px;
+                width: 80px;
+                background-color: black;
+            }
+        }
+
+        .r3 {
+            height: 300px;
+            width: 80px;
+            background-color: black;
+            position: absolute;
+            bottom: 0;
+            left: 280px;
+            animation: r3 3s infinite;
+        }
+        @keyframes r3 {
+            0%{
+                height: 5px;
+                width: 80px;
+                background-color: rgb(208, 29, 29);
+            }
+            25%{
+                height: 200px;
+                width: 80px;
+                background-color: rgb(31, 31, 174);
+            }
+             50%{
+                height: 600px;
+                width: 80px;
+                background-color: rgb(110, 205, 110);
+            }
+            75%{
+                height: 150px;
+                width: 80px;
+                background-color: rgb(254, 216, 1);
+            }
+            100%{
+                height: 10px;
+                width: 80px;
+                background-color: black;
+            }
+        }
+
+        .r4 {
+            height: 90px;
+            width: 80px;
+            background-color: black;
+            position: absolute;
+            bottom: 0;
+            left: 410px;
+            animation: r4 4s infinite;
+        }
+        @keyframes r4 {
+            0%{
+                height: 600px;
+                width: 80px;
+                background-color: rgb(159, 51, 51);
+            }
+            25%{
+                height: 200px;
+                width: 80px;
+                background-color: rgb(31, 31, 174);
+            }
+             50%{
+                height: 600px;
+                width: 80px;
+                background-color: rgb(110, 205, 110);
+            }
+            75%{
+                height: 150px;
+                width: 80px;
+                background-color: rgb(254, 216, 1);
+            }
+            100%{
+                height: 10px;
+                width: 80px;
+                background-color: black;
+            }
+        }
+
+        .r5 {
+            height: 250px;
+            width: 80px;
+            background-color: black;
+            position: absolute;
+            bottom: 0;
+            left: 540px;
+            animation: r5 5s infinite;
+        }
+        @keyframes r5 {
+            0%{
+                height: 100px;
+                width: 80px;
+                background-color: rgb(159, 51, 51);
+            }
+            25%{
+                height: 200px;
+                width: 80px;
+                background-color: rgb(31, 31, 174);
+            }
+             50%{
+                height: 600px;
+                width: 80px;
+                background-color: rgb(110, 205, 110);
+            }
+            75%{
+                height: 150px;
+                width: 80px;
+                background-color: rgb(254, 216, 1);
+            }
+            100%{
+                height: 10px;
+                width: 80px;
+                background-color: black;
+            }
+        }
+
+        .r6 {
+            height: 550px;
+            width: 80px;
+            background-color: black;
+            position: absolute;
+            bottom: 0;
+            left: 680px;
+            animation: r6 6s infinite;
+        }
+        @keyframes r6 {
+            0%{
+                height: 200px;
+                width: 80px;
+                background-color: rgb(159, 51, 51);
+            }
+            25%{
+                height: 200px;
+                width: 80px;
+                background-color: rgb(31, 31, 174);
+            }
+             50%{
+                height: 600px;
+                width: 80px;
+                background-color: rgb(110, 205, 110);
+            }
+            75%{
+                height: 150px;
+                width: 80px;
+                background-color: rgb(254, 216, 1);
+            }
+            100%{
+                height: 10px;
+                width: 80px;
+                background-color: black;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="outer">
+        <div class="r1"></div>
+        <div class="r2"></div>
+        <div class="r3"></div>
+        <div class="r4"></div>
+        <div class="r5"></div>
+        <div class="r6"></div>
+    </div>
+
+</body>
+
+</html>

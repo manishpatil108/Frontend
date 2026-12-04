@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrom</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .board{
+            height: 700px;
+            width: 700px;
+            background-image: url("carrom.jpeg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin: auto;
+            margin-top:50px;
+            position: relative;
+        }
+
+        .c1{
+            height:60px;
+            width:60px;
+            border-radius: 50%;
+            background-image: url("red-removebg-preview.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            position: absolute;
+            margin-top:280px;
+            margin-left: 280px;
+            transition: all 2s;
+        }
+
+        .c2{
+            height:60px;
+            width:60px;
+            border-radius: 50%;
+            background-image: url("skin-removebg-preview.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            position: absolute;
+            margin-top:280px;
+            margin-left: 360px;
+            transition: all 2s;
+        }
+
+        .c3{
+            height:60px;
+            width:60px;
+            border-radius: 50%;
+            background-image: url("skin-removebg-preview.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            position: absolute;
+            margin-top:360px;
+            margin-left: 280px;
+            transition: all 2s;
+        }
+
+        .c4{
+            height:60px;
+            width:60px;
+            border-radius: 50%;
+            background-image: url("red-removebg-preview.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            position: absolute;
+            margin-top:360px;
+            margin-left: 360px;
+            transition: all 2s;
+        }
+
+        
+        
+
+        .board:hover .c1{
+            transform: translate(-250px,-250px);
+        }
+
+        .board:hover .c2{
+            transform: translate(250px,-250px);
+            
+        }
+
+        .board:hover .c3{
+            transform: translate(-250px,250px);
+        }
+        
+        .board:hover .c4{
+            transform: translate(250px,250px);
+        }
+        
+        
+    </style>
+</head>
+<body>
+    
+    <div class="board">
+        
+        <div class="c1"></div>
+        <div class="c2"></div>
+        <div class="c3"></div>
+        <div class="c4"></div>
+        
+    </div>
+</body>
+</html>

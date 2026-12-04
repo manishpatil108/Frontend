@@ -1,0 +1,32 @@
+<html>
+<head>
+<script>
+
+//class: blue print of the object 
+//object: instance of the class  
+
+
+class Animal{
+  eat(){        //
+    console.log("animal eat...")
+	console.log(this.color)
+  }
+  
+  run(){
+    console.log("animal run...")
+  }
+}
+dog=new Animal()
+dog.color='black'
+dog.eat()
+dog.run()
+			
+cat=new Animal()
+cat.color='white'
+cat.eat()
+cat.run()
+
+
+</script>
+</head>
+</html>

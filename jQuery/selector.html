@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .ancestor *{
+            display: block;
+            border: 2px solid black;
+            color: lightgrey;
+            padding: 5px;
+            margin: 15px;
+        }
+    </style>
+    <script src="jquery-4.0.0.min.js"></script>
+    <script>
+       $("a").parent();
+       $("a").parents();
+       $("a").parents("ul");
+       $("img").attr("width","50px");
+       $("img").attr("height","50px");
+    </script>
+</head>
+<body>
+    <div class="ancestor">
+        <ul>
+            <li><a href="home.html">HOME</a></li>
+        </ul>
+    </div>
+    <div>
+        <h1>hiiiiiiiiiiiii</h1>
+        <p>welcomr <span>hiiiiii</span> to jquery</p>
+        <h3> oooooooooooooooooooooooooooo </h3>
+        <h4> jjjjjjjjjjjjjjjjjjjjjjjjj </h4>
+        <h5> bbbbbbbbbbbbbbbbbbbbbbb </h5>
+        <h6> {}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{}{} </h6>
+    </div>
+    <img src="building.jfif"/>
+</body>
+</html>

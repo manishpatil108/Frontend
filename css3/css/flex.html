@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer{
+            border: 2px solid;
+            display: flex;
+            height: 500px; 
+            /* justify-content: center; */
+            /* justify-content: start; */
+            /* justify-content: end; */
+            /* justify-content: space-around; */
+            justify-content: space-evenly;
+            justify-content: space-between;
+            align-items: center;
+            align-items: end;
+            align-items: start;
+            flex-wrap: wrap;
+            flex-direction: row;
+            flex-direction: row-reverse;
+            flex-direction: column;
+            flex-direction: column-reverse;
+        }
+        .inner{
+            height: 100px;
+            width: 100px;
+            background-color: red;
+            margin: 10px;
+        }
+
+        .a1{
+            align-self: center; 
+             flex-grow: 1;
+            flex-shrink: 2;
+        }
+
+         .a2{
+            align-self: end;
+            flex-grow: 2;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div class="inner a1">1</div>
+        <div class="inner">2</div>
+        <div class="inner a2">3</div>
+        <div class="inner">4</div>
+    </div>
+</body>
+</html>

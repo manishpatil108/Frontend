@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer{
+            width: 1000px;
+            height: 600px;
+            border: 2px solid black;
+            position: absolute;
+        }
+        .circle{
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            background-color: black;
+            position: absolute;
+            top: 500px;
+            animation: circle 3s infinite;
+        }
+
+        @keyframes circle {
+            0%{
+                top:500px;
+                left: 0px;
+                background-color: rgb(245, 126, 148);
+            }
+            10%{
+                top:0px;
+                left:250px;
+                background-color: rgb(173, 131, 233);
+            }
+            20%{
+                top:500px;
+                left:400px;
+                background-color: brown;
+            }
+            30%{
+                top:0px;
+                left: 600px;
+                background-color: rgb(227, 131, 240);
+            }
+            40%{
+                top:500px;
+                left: 900px;
+                background-color: rgb(117, 224, 248);
+            }
+            50%{
+                top:0px;
+                left: 600px;
+                background-color: rgb(227, 131, 240);
+            }
+            60%{
+                top:0px;
+                left: 600px;
+                background-color: rgb(227, 131, 240);
+            }
+            70%{
+                top:500px;
+                left:400px;
+                background-color: rgb(235, 142, 105);
+            }
+            80%{
+                top:0px;
+                left:250px;
+                background-color: rgb(173, 131, 233);
+            }
+            100%{
+                top:500px;
+                left: 0px;
+                background-color: rgb(245, 126, 148);
+            }
+    
+        }
+           
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div class="circle"></div>
+    </div>
+</body>
+</html>

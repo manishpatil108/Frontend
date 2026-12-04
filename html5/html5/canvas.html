@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <canvas id="mycanvas" height="500" width="500" style="border: 2px solid;"></canvas>
+    <script>
+        canvas = document.getElementById("mycanvas")
+        context = canvas.getContext("2d")
+
+        context.beginPath()
+        context.moveTo(100,100)
+        context.lineTo(400,100)
+        context.lineWidth=6
+        context.strokeStyle='red'
+        context.stroke()
+
+
+        
+        context.beginPath()
+        context.moveTo(100,100)
+        context.lineTo(100,400)
+        context.lineWidth=6
+        context.strokeStyle='blue'
+        context.stroke()
+
+        
+        context.beginPath()
+        context.moveTo(100,100)
+        context.lineTo(400,400)
+        context.lineWidth=6
+        context.strokeStyle='green'
+        context.stroke()
+
+        context.beginPath()
+        x=250
+        y=250
+        r=150
+        sa=0*Math.PI 
+        ea=2*Math.PI 
+        ck=true
+
+        context.arc(x,y,r,sa,ea,ck)
+            context.lineWidth=9
+        context.strokeStyle='yellow'
+        context.stroke()
+    </script>
+</body>
+</html>

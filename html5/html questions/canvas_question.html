@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <canvas id="mycanvas" height="600" width="600" style="border: 5px solid;"></canvas>
+    <script>
+        canvas = document.getElementById("mycanvas");
+        context = canvas.getContext("2d");
+        //circle;
+        context.beginPath();
+        x=300;
+        y=300;
+        r=200;
+        sa=0*Math.PI;
+        ea=2*Math.PI;
+        ck=true;
+
+        context.arc(x,y,r,sa,ea,ck);
+        context.lineWidth=9;
+        context.strokeStyle='black';
+        context.stroke();
+
+        //line 
+        context.beginPath()
+        context.moveTo(0,250); 
+        context.lineTo(110,250);
+        context.lineWidth=6;
+        context.strokeStyle='black';
+        context.stroke();
+
+        context.beginPath()
+        context.moveTo(0,350);
+        context.lineTo(110,350);
+        context.lineWidth=6;
+        context.strokeStyle='black';
+        context.stroke();
+
+        context.beginPath()
+        context.moveTo(490,250); 
+        context.lineTo(600,250);
+        context.lineWidth=6;
+        context.strokeStyle='black';
+        context.stroke();
+
+        context.beginPath()
+        context.moveTo(490,350); 
+        context.lineTo(600,350);
+        context.lineWidth=6;
+        context.strokeStyle='black';
+        context.stroke();
+
+        context.beginPath()
+        context.moveTo(250,0);
+        context.lineTo(250,110);
+        context.lineWidth=6;
+        context.strokeStyle="black";
+        context.stroke();
+
+        context.beginPath()
+        context.moveTo(350,0);
+        context.lineTo(350,110);
+        context.lineWidth=6;
+        context.strokeStyle="black";
+        context.stroke();
+
+        context.beginPath()
+        context.moveTo(250,490);
+        context.lineTo(250,600);
+        context.lineWidth=6;
+        context.strokeStyle="black";
+        context.stroke();
+
+        context.beginPath()
+        context.moveTo(350,490);
+        context.lineTo(350,600);
+        context.lineWidth=6;
+        context.strokeStyle="black";
+        context.stroke();
+
+        context.beginPath()
+        context.moveTo(0,0);
+        context.lineTo(600,600);
+        context.lineWidth=6;
+        context.strokeStyle="black";
+        context.stroke();
+
+        context.beginPath()
+        context.moveTo(600,0);
+        context.lineTo(0,600);
+        context.lineWidth=6;
+        context.strokeStyle="black";
+        context.stroke();
+
+        context.beginPath();
+        x=300;
+        y=300;
+        r=300;
+        sa=1.2*Math.PI;
+        ea=1.3*Math.PI;
+        ck=false;
+
+        context.arc(x,y,r,sa,ea,ck);
+        context.lineWidth=9;
+        context.strokeStyle='black';
+        context.stroke();
+
+        context.beginPath();
+        x=300;
+        y=300;
+        r=300;
+        sa=1.7*Math.PI;
+        ea=1.8*Math.PI;
+        ck=false;
+
+        context.arc(x,y,r,sa,ea,ck);
+        context.lineWidth=9;
+        context.strokeStyle='black';
+        context.stroke();
+
+         context.beginPath();
+        x=300;
+        y=300;
+        r=300;
+        sa=0.2*Math.PI;
+        ea=0.3*Math.PI;
+        ck=false;
+
+        context.arc(x,y,r,sa,ea,ck);
+        context.lineWidth=9;
+        context.strokeStyle='black';
+        context.stroke();
+
+           context.beginPath();
+        x=300;
+        y=300;
+        r=300;
+        sa=0.7*Math.PI;
+        ea=0.8*Math.PI;
+        ck=false;
+
+        context.arc(x,y,r,sa,ea,ck);
+        context.lineWidth=9;
+        context.strokeStyle='black';
+        context.stroke();
+
+
+
+        
+
+        
+    </script>
+</body>
+</html>
